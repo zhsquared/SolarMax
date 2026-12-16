@@ -45,3 +45,7 @@ pio test -e native
 ```
 Covers solar angles at the solstices/equinox, panel sign convention, limit clamping,
 and ESP32 pin validation.
+
+## License
+
+MIT
